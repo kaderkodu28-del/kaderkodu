@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "87580218629",
+    "project_id": "kaderkoduson",
+    "storage_bucket": "kaderkoduson.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:87580218629:android:ed27ab7c083f811637d36c",
+        "android_client_info": {
+          "package_name": "com.example.kaderkodu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkJiuP9YqWoClmf7RxoMxPf56JpHdxPXs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
